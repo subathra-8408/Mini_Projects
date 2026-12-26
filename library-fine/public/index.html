@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library Fine Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f7fb;
+      padding: 20px;
+    }
+
+    form {
+      max-width: 340px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    }
+
+    h1 {
+      font-size: 22px;
+      color: #1a4fa0;
+      margin-top: 0;
+    }
+
+    input, button {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 8px;
+      margin: 4px 0 12px;
+    }
+
+    button {
+      background: #1a4fa0;
+      color: white;
+      border: none;
+      border-radius: 5px;
+    }
+
+    #result {
+      font-weight: bold;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <form id="fineForm">
+    <h1>Library Fine Calculator</h1>
+
+    <label for="dueDate">Due date</label>
+    <input type="date" id="dueDate" required>
+
+    <label for="returnDate">Return date</label>
+    <input type="date" id="returnDate" required>
+
+    <button type="submit">Calculate Fine</button>
+
+    <p id="result"></p>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>

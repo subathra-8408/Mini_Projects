@@ -1,0 +1,22 @@
+
+body {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: auto;
+  padding: 16px;
+}
+
+h1 {
+  color: #1a4fa0;
+}
+
+.tagline {
+  font-weight: bold;
+}
+
+section {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 0 16px;
+  margin-bottom: 12px;
+}

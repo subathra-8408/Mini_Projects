@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Catalogue</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Product Catalogue</h1>
+
+    <section class="toolbar">
+        <label for="filter">Category:</label>
+
+        <select id="filter">
+            <option value="all">All</option>
+            <option value="electronics">Electronics</option>
+            <option value="stationery">Stationery</option>
+            <option value="home">Home</option>
+        </select>
+
+        <button id="reload" type="button">Reload</button>
+    </section>
+
+    <p id="status">Loading...</p>
+
+    <main id="list" class="grid"></main>
+
+    <form id="addForm">
+        <h2>Add Product</h2>
+
+        <input id="name" placeholder="Name" required>
+
+        <select id="category">
+            <option>Electronics</option>
+            <option>Stationery</option>
+            <option>Home</option>
+        </select>
+
+        <input id="price" type="number" min="1"
+               placeholder="Price" required>
+
+        <button type="submit">Add</button>
+
+        <p id="message"></p>
+    </form>
+
+    <script src="app.js"></script>
+
+</body>
+</html>

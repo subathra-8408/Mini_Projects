@@ -1,0 +1,51 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Bank Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>Secure Bank Portal</header>
+
+    <main>
+        <section id="loginCard" class="card">
+            <h2>Customer Login</h2>
+
+            <form id="loginForm">
+                <label for="username">Username</label>
+                <input id="username" autocomplete="username" required>
+
+                <label for="password">Password</label>
+                <input id="password" type="password"
+                       autocomplete="current-password" required>
+
+                <button type="submit">Login</button>
+            </form>
+        </section>
+
+        <section id="dashboard" class="card" hidden>
+            <h2>Welcome, <span id="name"></span></h2>
+
+            <p>Account: <strong id="account"></strong></p>
+            <p>Balance: <strong id="balance"></strong></p>
+
+            <button id="refreshBtn" type="button">
+                Refresh Details
+            </button>
+
+            <button id="logoutBtn" type="button" class="secondary">
+                Logout
+            </button>
+        </section>
+
+        <p id="message" role="status"></p>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
+```

@@ -1,0 +1,22 @@
+
+{
+  "name": "library-fine",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node server.js",
+    "test": "jest --coverage",
+    "test:unit": "jest tests/fine.test.js --verbose",
+    "test:integration": "jest tests/api.test.js --verbose"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "supertest": "^7.0.0"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": ["fine.js", "app.js"]
+  }
+}
